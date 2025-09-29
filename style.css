@@ -1,0 +1,192 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== THEME VARIABLES ====== */
+:root {
+  --bg-color: #f4f6f9;
+  --text-color: #222;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --accent: linear-gradient(135deg, #6a11cb, #2575fc);
+  --link-color: #2575fc;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #eee;
+  --card-bg: rgba(30, 30, 30, 0.9);
+  --accent: linear-gradient(135deg, #ff512f, #dd2476);
+  --link-color: #00d4ff;
+}
+
+/* ====== BODY ====== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  width: 90%;
+  max-width: 650px;
+  text-align: center;
+}
+
+/* ====== HEADER ====== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+#themeToggle {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+#themeToggle:hover {
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* ====== SEARCH BOX ====== */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  width: 70%;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+}
+
+body.dark .search-box input {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* ====== PROFILE CARD ====== */
+.profile-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s, background 0.3s;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-card img {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  margin-bottom: 15px;
+  border: 4px solid #fff;
+}
+
+.profile-card h2 {
+  margin: 10px 0;
+  font-size: 1.6rem;
+}
+
+.profile-card p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.profile-card a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: var(--accent);
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.profile-card a:hover {
+  opacity: 0.9;
+}
+
+/* ====== REPOS ====== */
+.repos {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.repos h3 {
+  margin-bottom: 10px;
+}
+
+.repos ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.repos ul li {
+  margin: 8px 0;
+}
+
+.repos ul li a {
+  color: var(--link-color);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.repos ul li a:hover {
+  text-decoration: underline;
+}
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

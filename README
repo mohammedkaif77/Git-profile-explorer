@@ -1,0 +1,11 @@
+GitProfile Explorer is a beginner-friendly yet attractive web application built with HTML, CSS, and JavaScript. It helps users explore any GitHub profile by just entering a username. The app fetches real-time data from the GitHub REST API and displays key details such as:
+
+👤 Profile picture & bio
+
+📂 Public repositories
+
+⭐ Followers & Following count
+
+🔗 Direct link to GitHub profile
+
+This project demonstrates API integration, DOM manipulation, and responsive UI design—making it a great addition to a beginner’s JavaScript portfolio.
